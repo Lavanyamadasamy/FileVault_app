@@ -1,0 +1,60 @@
+.dashboard-layout {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 220px;
+  flex-shrink: 0;
+
+  .MuiDrawer-paper {
+    width: 220px;
+    background-color: #1e1e2f;
+    color: white;
+    box-sizing: border-box;
+  }
+
+  .MuiListItemButton-root {
+    color: white;
+
+    &:hover {
+      background-color: #2e2e3f;
+    }
+
+    &.Mui-selected {
+      background-color: #3f51b5;
+    }
+
+    .MuiListItemIcon-root {
+      color: white;
+    }
+  }
+}
+
+.sidebar-inner {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.main-content {
+  flex-grow: 1;
+  width: 100%;
+  padding: 24px;
+  background-color: #f5f6fa;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.logout-section {
+  position: absolute;
+  bottom: 1rem;
+  width: 100%;
+}
+
+.logout-dialog {
+  padding: 2%;
+}

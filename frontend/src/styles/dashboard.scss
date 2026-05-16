@@ -1,0 +1,63 @@
+.dashboard-layout {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  background-color: #1e1e2f;
+  color: white;
+
+  .MuiListItem-root {
+    color: white;
+    &:hover {
+      background-color: #2e2e3f;
+    }
+    &.Mui-selected {
+      background-color: #3f51b5;
+    }
+  }
+}
+
+.main-content {
+  flex-grow: 1;
+  padding: 20px;
+  background-color: #f5f6fa;
+}
+
+.dashboard-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+
+  .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #3f51b5;
+  }
+
+  .profile {
+    font-size: 1rem;
+    color: #333;
+  }
+}
+.dashboard-content {
+  background-color: #f5f6fa;
+  width: 100%;
+  box-sizing: border-box;
+  // min-height: 100vh;
+
+  .summary-card {
+    background-color: #fff;
+    border-radius: 8px;
+  }
+
+  .MuiTableCell-root {
+    font-size: 0.95rem;
+  }
+
+  .MuiChip-label {
+    font-weight: 500;
+  }
+}

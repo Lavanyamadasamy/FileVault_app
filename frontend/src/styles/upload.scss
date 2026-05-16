@@ -1,0 +1,46 @@
+.upload-content {
+    padding: 24px;
+    background-color: #f5f6fa;
+    min-height: 100vh;
+    overflow: visible;
+}
+
+.upload-box {
+    padding: 32px;
+    text-align: center;
+    background-color: #fff;
+    border-radius: 8px;
+    border: 2px dashed #ccc;
+    cursor: pointer;
+}
+
+.MuiListItemSecondaryAction-root {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.drop-zone {
+    border: 2px dashed #ccc;
+    padding: 2rem;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+
+    &:hover {
+        background-color: #f9f9f9;
+    }
+
+    .clickable {
+        color: #1976d2;
+        text-decoration: underline;
+    }
+
+    svg {
+        transition: transform 0.2s ease;
+    }
+
+    &:hover svg {
+        transform: scale(1.1);
+    }
+}
